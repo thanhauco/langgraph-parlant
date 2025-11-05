@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-openai
+parlant
+python-dotenv
+pytest
+httpx
